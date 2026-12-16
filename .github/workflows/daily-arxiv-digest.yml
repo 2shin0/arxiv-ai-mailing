@@ -1,6 +1,6 @@
 name: Daily arXiv AI Papers Digest
 
-on:
+#on:
   schedule:
     - cron: '30 0 * * 1-5'  # 9:30 KST (UTC 00:30)
     - cron: '0 1 * * 1-5'   # 10:00 KST (UTC 01:00)
